@@ -1,0 +1,788 @@
+{
+  "demo": {
+    "comments": [
+      {
+        "id": "1e934b6a-66e3-4db6-84e9-86918f50b2b5",
+        "author": "Mentor",
+        "text": "Use Share to copy a collaboration link for this document.",
+        "createdAt": "2026-04-28T16:29:30.783Z"
+      }
+    ],
+    "activities": [
+      {
+        "id": "f71d2dc7-b48d-4457-b05f-3d0ca394fae2",
+        "type": "edit",
+        "text": "Edited document content (5 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T18:23:49.963Z"
+      },
+      {
+        "id": "2ff50375-45b1-445c-bac7-b604f6e09a80",
+        "type": "share",
+        "text": "Shared with sureshpalsinghpanwar8421@gmail.com as editor",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T18:23:41.275Z"
+      },
+      {
+        "id": "seed-demo-activity",
+        "type": "created",
+        "text": "Presentation-ready project report seeded",
+        "at": "2026-04-28T16:44:55.046Z",
+        "by": "System"
+      }
+    ],
+    "versions": [
+      {
+        "id": "49d4ba04-9042-4997-bbc3-8ab320393307",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><p><strong>Project objective:</strong> Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p><h2>Key Features</h2><ul><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul><h2>Technology Stack</h2><p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p><h2>Realtime Workflow</h2><p>When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p>",
+        "at": "2026-04-28T18:23:41.275Z",
+        "by": "Suresh"
+      }
+    ],
+    "permissions": {
+      "sureshpalsinghpanwar8421@gmail.com": "editor"
+    },
+    "ownerId": null,
+    "createdAt": "2026-04-28T16:37:16.411Z",
+    "updatedAt": "2026-04-28T18:23:49.963Z",
+    "id": "demo",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1>"
+  },
+  "14fa57d9": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "seed-14fa57d9-activity",
+        "type": "created",
+        "text": "Presentation-ready project report seeded",
+        "at": "2026-04-28T16:44:55.046Z",
+        "by": "System"
+      }
+    ],
+    "versions": [],
+    "createdAt": "2026-04-28T16:38:43.383Z",
+    "updatedAt": "2026-04-28T16:38:43.383Z",
+    "id": "14fa57d9",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><p><strong>Project objective:</strong> Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p><h2>Key Features</h2><ul><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul><h2>Technology Stack</h2><p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p><h2>Realtime Workflow</h2><p>When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p>"
+  },
+  "2a445e11": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "a3b06ec5-8d2f-4f8e-95bf-9be05148f249",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:05:26.585Z"
+      },
+      {
+        "id": "dd61ceae-41de-440d-9d9c-32504453f69f",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:05:26.032Z"
+      },
+      {
+        "id": "df0e31f4-7628-4cef-bf62-42ea57392a73",
+        "type": "edit",
+        "text": "Edited document content (110 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:05:18.525Z"
+      },
+      {
+        "id": "0925849a-cb9e-4959-b7f6-210a86b42904",
+        "type": "edit",
+        "text": "Edited document content (110 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:05:17.590Z"
+      },
+      {
+        "id": "1341529d-8de6-47fd-a8bb-ef9400c272d3",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:05:16.050Z"
+      },
+      {
+        "id": "864a5192-3355-4e6f-b810-e1df033e14d1",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:04:01.311Z"
+      },
+      {
+        "id": "61dd0bdd-5db6-4f9a-826c-bd9a8a814f8b",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:03:38.734Z"
+      },
+      {
+        "id": "62636f54-68e1-440f-8681-e2396fb03e9a",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:03:14.023Z"
+      },
+      {
+        "id": "a7b3a837-1a4c-49a2-88c6-ec4505413ed0",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:03:13.333Z"
+      },
+      {
+        "id": "5e276735-e947-4699-bf6e-be12733e61d5",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:02:36.722Z"
+      },
+      {
+        "id": "25c0971f-89c1-4c28-9572-4d981a96e68d",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:02:33.851Z"
+      },
+      {
+        "id": "e16a1bdf-eaef-4aee-8323-0d367f41f102",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:02:30.122Z"
+      },
+      {
+        "id": "e246a4c4-d15b-493c-8c1a-29bdd3a80242",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:02:26.776Z"
+      },
+      {
+        "id": "066b6a7f-2944-4b12-9025-5622059bf426",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:02:25.350Z"
+      },
+      {
+        "id": "eaa02fed-2b8f-49c9-8b1a-b8a53b67d147",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:33.441Z"
+      },
+      {
+        "id": "233df96e-fe3c-4f23-92cc-257f6d49e78f",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:31.702Z"
+      },
+      {
+        "id": "3cd6e545-140a-4cb2-a3a1-dae334ffcb2b",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:31.291Z"
+      },
+      {
+        "id": "99cb26e9-7d7b-4a49-832c-0a9aa08d3206",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:30.913Z"
+      },
+      {
+        "id": "b139b7a4-8d09-411f-9198-506ae393dfbe",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:30.576Z"
+      },
+      {
+        "id": "d7e89c60-d11a-46f7-9dc3-f3401d42e824",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:30.197Z"
+      },
+      {
+        "id": "742d8f10-1a68-4b43-8e69-137a962a5c0f",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:29.427Z"
+      },
+      {
+        "id": "2f504e34-d097-40fe-8ca5-125571aa5d80",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:28.652Z"
+      },
+      {
+        "id": "e5ec5217-d4fc-4668-90a2-ce4a2da64414",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:23.210Z"
+      },
+      {
+        "id": "494ee2a1-0aa7-46a8-987b-b3d390573caa",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:22.530Z"
+      },
+      {
+        "id": "c70b4fcb-85cc-4245-8610-18279478813e",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:21.983Z"
+      },
+      {
+        "id": "c385a462-d075-49ce-9269-871ede958a37",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Lakshya",
+        "at": "2026-04-28T17:01:17.873Z"
+      },
+      {
+        "id": "ff42447c-aa6d-41fb-b765-245dda0bf08d",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:06.335Z"
+      },
+      {
+        "id": "049876b6-0681-45a4-b5f1-cea4b323f5b1",
+        "type": "edit",
+        "text": "Edited document content (109 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:05.091Z"
+      },
+      {
+        "id": "ec620d63-c1d5-4167-838c-b1d2b32fe32f",
+        "type": "edit",
+        "text": "Edited document content (110 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:01:04.213Z"
+      },
+      {
+        "id": "ce8974f3-3a00-4e2d-bd01-2c064be58fe9",
+        "type": "edit",
+        "text": "Edited document content (110 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:00:57.163Z"
+      }
+    ],
+    "versions": [
+      {
+        "id": "2643c454-b5ff-40ea-8218-24e5ad0122ad",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><br></p></h1>",
+        "at": "2026-04-28T17:05:26.032Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "8ff5ff54-9a43-4557-9c0e-d50bb0bb0c2a",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><br></p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">HELLO</p></h1>",
+        "at": "2026-04-28T17:05:18.525Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "2019c1fe-51d5-4ba9-843b-03c3dd34f767",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><br></p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">HE</p></h1>",
+        "at": "2026-04-28T17:05:17.590Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "51f28653-1fa5-4b53-8ce1-295044ed2243",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><br></p><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><br></p></h1>",
+        "at": "2026-04-28T17:05:16.050Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "fc7e0e47-7b24-4bd9-a661-8c8fbf3678f1",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p></h1>",
+        "at": "2026-04-28T17:04:01.311Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "6b1a098b-4186-4296-853a-0a46a4e0228e",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1><br></h1>",
+        "at": "2026-04-28T17:03:38.734Z",
+        "by": "Lakshya"
+      },
+      {
+        "id": "092a971a-f04c-438e-b15a-defed67b5e82",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>hello</h1>",
+        "at": "2026-04-28T17:03:14.023Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "68f82858-e4cb-4305-a0b9-c2a54c96251c",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "<h1>he</h1>",
+        "at": "2026-04-28T17:03:13.333Z",
+        "by": "Lakshya"
+      }
+    ],
+    "createdAt": "2026-04-28T16:44:55.046Z",
+    "updatedAt": "2026-04-28T17:05:26.585Z",
+    "id": "2a445e11",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "<h1>Realtime Collaboration Tool (Google Docs)</h1><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><strong>Project objective:</strong>&nbsp;Build a professional multi-user document editor where collaborators can write, review, comment, and track changes in real time.</p></h1><h2>Key Features</h2><h1><ul style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\"><li>Multi-user login with name, role, and live presence.</li><li>Realtime editing using Socket.io rooms.</li><li>Autosave, document list, templates, comments, activity timeline, and version history.</li><li>Export option for downloading the document as HTML.</li></ul></h1><h2>Technology Stack</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p></h1><h2>Realtime Workflow</h2><h1><p style=\"font-family: Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400;\">When a user types, the browser sends an event to the backend. The backend saves the document and broadcasts the updated content to other connected users in the same document room.</p></h1>"
+  },
+  "d75a365d": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "08e2968a-a3e8-45b6-b57d-d9c3eb14a27a",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:04:09.208Z",
+        "by": "Suresh"
+      }
+    ],
+    "versions": [],
+    "createdAt": "2026-04-28T17:04:09.208Z",
+    "updatedAt": "2026-04-28T17:04:09.208Z",
+    "id": "d75a365d",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io.</li>\n        <li>Multi-user presence with names, roles, typing state, and collaborator avatars.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and document statistics.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend saves the document and broadcasts the update to every other connected user in the same document room.</p>\n    "
+  },
+  "6e354c66": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "de456654-7e5b-4a5d-9d6e-a5dca4435105",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:04:10.161Z",
+        "by": "Suresh"
+      }
+    ],
+    "versions": [],
+    "createdAt": "2026-04-28T17:04:10.161Z",
+    "updatedAt": "2026-04-28T17:04:10.163Z",
+    "id": "6e354c66",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io.</li>\n        <li>Multi-user presence with names, roles, typing state, and collaborator avatars.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and document statistics.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend saves the document and broadcasts the update to every other connected user in the same document room.</p>\n    "
+  },
+  "aa4877e9": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "38bf7589-f49f-44c6-b9bd-504b6ff9d125",
+        "type": "share",
+        "text": "Shared with sureshpalsinghpanwar8421@gmail.com as editor",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:33:40.783Z"
+      },
+      {
+        "id": "5194811b-0f0b-4cf8-b1cf-16bbc2b642c1",
+        "type": "share",
+        "text": "Shared with sureshpalsinghpanwar8421@gmail.com as editor",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:28:27.581Z"
+      },
+      {
+        "id": "6d12bfaa-f379-41d8-8dbf-27254d717ae9",
+        "type": "share",
+        "text": "Shared with sureshpalsinghpanwar8421@gmail.com as editor",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:27:06.730Z"
+      },
+      {
+        "id": "69c3e0f7-b5b7-4c2f-96c1-c0009a73cf9b",
+        "type": "share",
+        "text": "Shared with reviewer@example.com as commenter",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:10:57.403Z"
+      },
+      {
+        "id": "7eb2d2fe-cc72-4505-9829-d5c1be908453",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:10:35.063Z",
+        "by": "Trainer Owner"
+      }
+    ],
+    "versions": [],
+    "permissions": {
+      "reviewer@example.com": "commenter",
+      "sureshpalsinghpanwar8421@gmail.com": "editor"
+    },
+    "ownerId": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "createdAt": "2026-04-28T17:10:35.063Z",
+    "updatedAt": "2026-04-28T17:33:40.783Z",
+    "id": "aa4877e9",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p>\n    "
+  },
+  "64f310e8": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "42695890-2201-4ff2-8634-0a6de0dfa6ae",
+        "type": "edit",
+        "text": "Edited document content (106 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:37.622Z"
+      },
+      {
+        "id": "e3746343-edfb-44c7-898a-8f4af0ac1b40",
+        "type": "edit",
+        "text": "Edited document content (105 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:36.392Z"
+      },
+      {
+        "id": "d7676f23-4870-4ebe-b953-03a2e90546f8",
+        "type": "edit",
+        "text": "Edited document content (105 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:35.262Z"
+      },
+      {
+        "id": "58d00aec-6d4f-4584-a745-d8cfa12ad052",
+        "type": "edit",
+        "text": "Edited document content (105 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:34.920Z"
+      },
+      {
+        "id": "81b59217-29a2-438b-93ab-0c904e4912c7",
+        "type": "edit",
+        "text": "Edited document content (106 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:34.254Z"
+      },
+      {
+        "id": "aa80d2c2-6db6-41fb-aa79-9eca3e2261b6",
+        "type": "edit",
+        "text": "Edited document content (106 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:09.347Z"
+      },
+      {
+        "id": "a907eda8-5930-4179-96e8-f18eb139675f",
+        "type": "edit",
+        "text": "Edited document content (106 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:08.699Z"
+      },
+      {
+        "id": "01ef3060-f0d1-4576-bffd-1ecd339d4052",
+        "type": "edit",
+        "text": "Edited document content (105 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:28:07.756Z"
+      },
+      {
+        "id": "cf73225b-948d-4b09-a98c-03e4e7e1bcbb",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:28:02.913Z",
+        "by": "Suresh"
+      }
+    ],
+    "versions": [
+      {
+        "id": "4f1861b4-589b-4c8f-831a-a058d7744f4d",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p><br></p>\n    ",
+        "at": "2026-04-28T17:28:36.392Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "4f226af3-3b2f-43d0-97de-ce167213fcee",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p>\n    ",
+        "at": "2026-04-28T17:28:35.262Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "ee49867b-2e89-4654-898d-3fb4470cc0f9",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p><br></p>\n    ",
+        "at": "2026-04-28T17:28:34.920Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "d66bb57f-fc5c-4507-ae11-d165f05e7681",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p>hii</p>\n    ",
+        "at": "2026-04-28T17:28:34.254Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "f6e10a09-35c1-46ec-9f26-59e990d974be",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p>hiii</p>\n    ",
+        "at": "2026-04-28T17:28:09.347Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "3e101af1-cca0-4deb-b885-d7114e0969fb",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p>h</p>\n    ",
+        "at": "2026-04-28T17:28:08.699Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "3656f67f-a5a9-48b0-9abd-aa04640f5534",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p><br></p>\n    ",
+        "at": "2026-04-28T17:28:07.756Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "cc960529-2bcc-4a0f-ab78-c0e1cc349a70",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p>\n    ",
+        "at": "2026-04-28T17:28:02.915Z",
+        "by": "Suresh"
+      }
+    ],
+    "permissions": {},
+    "ownerId": "1de041d7-97d5-48fb-86a3-3c8721ba13f4",
+    "createdAt": "2026-04-28T17:28:02.913Z",
+    "updatedAt": "2026-04-28T17:28:37.622Z",
+    "id": "64f310e8",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p><p>hiii</p>\n    "
+  },
+  "c1f7e4d6": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "4336e74b-d209-47cb-83f9-e7365bdc096b",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:34:18.649Z"
+      },
+      {
+        "id": "75892ff7-f0ef-4374-9798-e6ac4c01677e",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:34:00.663Z"
+      },
+      {
+        "id": "0da7e0de-8950-4cf1-a35f-54158e9e41ab",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:34:00.170Z"
+      },
+      {
+        "id": "27b81444-65d4-4ab2-95d8-a22b922f6fa1",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Suresh",
+        "at": "2026-04-28T17:33:52.135Z"
+      },
+      {
+        "id": "1da43fbe-d63c-4969-b6b1-0ffd1b2875b4",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:33:45.829Z",
+        "by": "Suresh"
+      }
+    ],
+    "versions": [
+      {
+        "id": "40049443-daea-4d08-9db6-889b830e3240",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii</h1>\n    ",
+        "at": "2026-04-28T17:34:00.663Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "a9427001-d38b-4e7c-868a-df67cf70ac4a",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>h</h1>\n    ",
+        "at": "2026-04-28T17:34:00.170Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "3321b3a7-8d80-424a-98f7-913541d08467",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1><br></h1>\n    ",
+        "at": "2026-04-28T17:33:52.135Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "28b28a57-2134-4749-a869-3be11cbf0200",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p>\n    ",
+        "at": "2026-04-28T17:33:45.832Z",
+        "by": "Suresh"
+      }
+    ],
+    "permissions": {},
+    "ownerId": "1de041d7-97d5-48fb-86a3-3c8721ba13f4",
+    "createdAt": "2026-04-28T17:33:45.829Z",
+    "updatedAt": "2026-04-28T17:34:18.649Z",
+    "id": "c1f7e4d6",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": ""
+  },
+  "f89ff231": {
+    "comments": [],
+    "activities": [
+      {
+        "id": "84414615-c606-4e01-9d41-5ea00cef3abc",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:38:04.471Z"
+      },
+      {
+        "id": "70b28bc8-e44e-4cd4-ae6f-19bdc24a56de",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:38:03.135Z"
+      },
+      {
+        "id": "7023e9f5-f999-44b7-a03e-50ce054ea520",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Suresh",
+        "at": "2026-04-28T17:37:57.010Z"
+      },
+      {
+        "id": "93caf7c1-f48f-4148-afea-403515574aa6",
+        "type": "share",
+        "text": "Shared with sureshpalsinghpanwar8421@gmail.com as editor",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:37:26.147Z"
+      },
+      {
+        "id": "ab8a649a-9ecb-4210-af5d-1c41b949a0a3",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:34:27.293Z"
+      },
+      {
+        "id": "255b2192-6667-4ecd-b921-507f2886ff37",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:34:26.494Z"
+      },
+      {
+        "id": "047798b3-7401-4038-b867-e5ba5a928e75",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:34:25.416Z"
+      },
+      {
+        "id": "710a16c0-afa0-43a2-8ad7-3e60a9beef23",
+        "type": "edit",
+        "text": "Edited document content (1 words)",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:34:14.297Z"
+      },
+      {
+        "id": "be5a9ad2-ca2e-4b32-be11-8e5b2596db68",
+        "type": "edit",
+        "text": "Edited document content",
+        "by": "Trainer Owner",
+        "at": "2026-04-28T17:34:13.355Z"
+      },
+      {
+        "id": "e8623951-d6d2-4711-a6e4-fc54c720ba44",
+        "type": "created",
+        "text": "Created from Project report template",
+        "at": "2026-04-28T17:34:08.547Z",
+        "by": "Trainer Owner"
+      }
+    ],
+    "versions": [
+      {
+        "id": "0661b782-8ecf-4249-a9b7-dae667c79c50",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii,he</h1>\n    ",
+        "at": "2026-04-28T17:38:03.135Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "38f76e0f-0daa-4d7c-82bf-cfc63f3a1d7a",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii,hel</h1>\n    ",
+        "at": "2026-04-28T17:37:57.010Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "1b2867ac-2730-4261-a3ac-4dfb4e2bc4ad",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii,hello</h1>\n    ",
+        "at": "2026-04-28T17:37:26.147Z",
+        "by": "Suresh"
+      },
+      {
+        "id": "afb1983e-06c5-48c3-8d62-926b1de07636",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii,he</h1>\n    ",
+        "at": "2026-04-28T17:34:26.494Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "ee7faaec-ec67-480b-9c3d-79a7501d9e0f",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii,</h1>\n    ",
+        "at": "2026-04-28T17:34:25.416Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "8d39bb6c-8ae1-494f-a705-1743a3c1d78b",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>hii</h1>\n    ",
+        "at": "2026-04-28T17:34:14.297Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "c4d77f19-8c87-4ca9-a1a8-d971292443a1",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1><br></h1>\n    ",
+        "at": "2026-04-28T17:34:13.355Z",
+        "by": "Trainer Owner"
+      },
+      {
+        "id": "17b52950-2cbd-4273-89df-3e40b8c42a4d",
+        "title": "Realtime Collaboration Tool - Project Report",
+        "content": "\n      <h1>Realtime Collaboration Tool (Google Docs)</h1>\n      <p><strong>Project objective:</strong> Build a professional multi-user document editor where multiple collaborators can write, review, comment, and track changes in real time.</p>\n      <h2>Core Features</h2>\n      <ul>\n        <li>Realtime document syncing using Socket.io rooms.</li>\n        <li>Account login, permissions, sharing, and collaborator presence.</li>\n        <li>Autosave, comments, activity timeline, templates, export, and version history.</li>\n      </ul>\n      <h2>Technology Stack</h2>\n      <p>Frontend: HTML, CSS, JavaScript. Backend: Node.js, Express.js, Socket.io. Storage: JSON file database for local project demonstration.</p>\n      <h2>How It Works</h2>\n      <p>When one user edits the document, the browser sends a WebSocket event to the backend. The backend checks permissions, saves the document, and broadcasts the update to other users in the same document room.</p>\n    ",
+        "at": "2026-04-28T17:34:08.549Z",
+        "by": "Trainer Owner"
+      }
+    ],
+    "permissions": {
+      "sureshpalsinghpanwar8421@gmail.com": "editor"
+    },
+    "ownerId": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "createdAt": "2026-04-28T17:34:08.547Z",
+    "updatedAt": "2026-04-28T17:38:04.471Z",
+    "id": "f89ff231",
+    "title": "Realtime Collaboration Tool - Project Report",
+    "content": "\n      <h1><br></h1>\n    "
+  }
+}

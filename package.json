@@ -1,0 +1,16 @@
+{
+  "name": "realtime-collaboration-tool",
+  "version": "1.0.0",
+  "description": "Professional realtime collaborative document editor project.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "npm": "^11.13.0",
+    "socket.io": "^4.7.5",
+    "start": "^5.1.0"
+  }
+}

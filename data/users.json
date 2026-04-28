@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+      "name": "Trainer Owner",
+      "email": "owner@example.com",
+      "role": "Editor",
+      "color": "#246bfe",
+      "passwordHash": {
+        "salt": "f688a73dcd834111589e722f4b092766",
+        "hash": "07ee52af0ccae5b8cb462a21ad4e05fc74865f78b37164ab4a419a4be98aafce"
+      },
+      "createdAt": "2026-04-28T17:10:23.996Z"
+    },
+    {
+      "id": "a4c4f34a-9453-458c-b4ac-489f32435956",
+      "name": "Trainer Reviewer",
+      "email": "reviewer@example.com",
+      "role": "Reviewer",
+      "color": "#246bfe",
+      "passwordHash": {
+        "salt": "ebed694b1d67238c6e7c1a9c8e8da839",
+        "hash": "fc4ad6563b1bee7f530a4c97de9c48a71e602ef572ce373c4448e5e3af7d0cb0"
+      },
+      "createdAt": "2026-04-28T17:10:58.320Z"
+    },
+    {
+      "id": "1de041d7-97d5-48fb-86a3-3c8721ba13f4",
+      "name": "Suresh",
+      "email": "sureshpalsinghpanwar8421@gmail.com",
+      "role": "Editor",
+      "color": "#1d7f75",
+      "passwordHash": {
+        "salt": "7ada37c65fc82b9f1a8f33658326b6ce",
+        "hash": "607b7944b8d6111c34402cb3296c048814e2012c690a56ace9e13f58bfd477f1"
+      },
+      "createdAt": "2026-04-28T17:21:41.272Z"
+    },
+    {
+      "id": "55860126-c683-4c1a-8b84-f3b42742f684",
+      "name": "Lakshya",
+      "email": "lakshyadefaulter@gmail.com",
+      "role": "Editor",
+      "color": "#1d7f75",
+      "passwordHash": {
+        "salt": "8b9a5a1b3139e0b29816cac4b2a426ae",
+        "hash": "8002165dd0dc182442176657b2f09bf57c0fdc1db7400d6fcb41fe16b6a1aeaf"
+      },
+      "createdAt": "2026-04-28T17:24:15.922Z"
+    }
+  ],
+  "sessions": {
+    "656cab01-02ba-414b-992e-aa07faa328bc": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "49a2d83d-e830-468b-bd4e-bc2fed288681": "a4c4f34a-9453-458c-b4ac-489f32435956",
+    "c09457da-75db-41a9-b3a2-5d9ba0ceadaf": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "e3af66de-09ed-4442-92eb-fe8eb697aa91": "1de041d7-97d5-48fb-86a3-3c8721ba13f4",
+    "1a278b25-e130-4ae0-883a-ce731ad2280d": "55860126-c683-4c1a-8b84-f3b42742f684",
+    "6bd999fe-e7bf-408a-9425-a4a5627c0963": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "812570a6-31de-4faa-aa33-7211c5beb13d": "1de041d7-97d5-48fb-86a3-3c8721ba13f4",
+    "03bec7fd-d5dc-4231-85f7-6cc5e0e81976": "e43f5cf4-9d38-4a46-b66f-cebdabb40656",
+    "50a78ec6-32ad-4b9a-8b30-f2141345f900": "1de041d7-97d5-48fb-86a3-3c8721ba13f4"
+  }
+}

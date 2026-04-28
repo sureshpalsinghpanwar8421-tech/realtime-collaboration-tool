@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realtime Collaboration Tool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=5">
+</head>
+<body>
+  <div class="identity-modal show" id="identityModal">
+    <div class="auth-showcase">
+      <span class="modal-kicker">Final year project</span>
+      <h2>Realtime Collaboration Tool</h2>
+      <p>A Google Docs inspired workspace with live editing, auth, sharing permissions, comments, version history, autosave, and activity tracking.</p>
+      <div class="feature-stack">
+        <span>Socket.io realtime sync</span>
+        <span>Owner / Editor / Commenter / Viewer</span>
+        <span>Autosave + activity timeline</span>
+      </div>
+    </div>
+    <form class="identity-card" id="identityForm">
+      <span class="modal-kicker">Realtime Collaboration Tool</span>
+      <h1>Login to workspace</h1>
+      <p>Create two accounts in two tabs to demo real multi-user collaboration, sharing, and permissions.</p>
+      <div class="auth-switch">
+        <button class="active" type="button" data-auth-mode="login">Login</button>
+        <button type="button" data-auth-mode="register">Sign up</button>
+      </div>
+      <label>
+        Display name
+        <input id="nameInput" placeholder="Example: Suresh" maxlength="28">
+      </label>
+      <label>
+        Email
+        <input id="emailInput" type="email" placeholder="suresh@example.com" required>
+      </label>
+      <label>
+        Password
+        <input id="passwordInput" type="password" placeholder="Minimum 4 characters" minlength="4" required>
+      </label>
+      <label>
+        Role
+        <select id="roleInput">
+          <option>Editor</option>
+          <option>Reviewer</option>
+          <option>Trainer</option>
+          <option>Viewer</option>
+        </select>
+      </label>
+      <button type="submit" id="authSubmit">Login</button>
+      <p class="auth-message" id="authMessage"></p>
+    </form>
+  </div>
+
+  <div class="identity-modal" id="shareModal">
+    <form class="identity-card" id="shareForm">
+      <span class="modal-kicker">Permission sharing</span>
+      <h1>Share document</h1>
+      <p>Invite another account by email and choose what they can do.</p>
+      <label>
+        Collaborator email
+        <input id="shareEmail" type="email" placeholder="friend@example.com" required>
+      </label>
+      <label>
+        Permission
+        <select id="sharePermission">
+          <option value="editor">Editor - can edit and comment</option>
+          <option value="commenter">Commenter - can comment only</option>
+          <option value="viewer">Viewer - can view only</option>
+        </select>
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="closeShareBtn">Cancel</button>
+        <button type="submit">Share access</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">C</div>
+        <div>
+          <strong>CollabFlow</strong>
+          <span>Google Docs style editor</span>
+        </div>
+      </div>
+
+      <section class="account-card">
+        <div class="mini-avatar" id="accountAvatar">U</div>
+        <div>
+          <strong id="accountName">Not signed in</strong>
+          <span id="accountEmail">Login required</span>
+        </div>
+        <button id="logoutBtn" type="button">Logout</button>
+      </section>
+
+      <button class="new-doc" id="newDocBtn" type="button">
+        <span>+</span>
+        New project doc
+      </button>
+
+      <section class="panel">
+        <div class="panel-head">
+          <p class="eyebrow">Documents</p>
+          <span id="documentTotal">0</span>
+        </div>
+        <input class="search-box" id="documentSearch" placeholder="Search documents">
+        <div class="doc-list" id="docList"></div>
+      </section>
+
+      <section class="panel">
+        <p class="eyebrow">Templates</p>
+        <div class="template-grid" id="templateGrid"></div>
+      </section>
+
+      <section class="panel compact">
+        <p class="eyebrow">Live users</p>
+        <div class="avatars" id="avatars"></div>
+        <div class="presence-list" id="presenceList"></div>
+        <p class="hint" id="presenceText">Connecting collaborators...</p>
+      </section>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="title-block">
+          <input id="docTitle" class="doc-title" value="Loading document..." aria-label="Document title">
+          <div class="meta-row">
+            <span class="save-state" id="saveState">Opening realtime session</span>
+            <span class="status-pill" id="socketState">Offline</span>
+            <span class="status-pill" id="accessLevel">No access</span>
+            <span class="status-pill">Autosave</span>
+            <span class="status-pill">Version history</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="exportBtn" class="icon-button" type="button" title="Export document">Export</button>
+          <button id="themeBtn" class="icon-button" type="button" title="Toggle theme">◐</button>
+          <button id="shareBtn" class="share-button" type="button">Share</button>
+        </div>
+      </header>
+
+      <div class="toolbar" aria-label="Editor toolbar">
+        <button data-cmd="undo" type="button" title="Undo">↶</button>
+        <button data-cmd="redo" type="button" title="Redo">↷</button>
+        <span class="divider"></span>
+        <button data-cmd="bold" type="button" title="Bold"><strong>B</strong></button>
+        <button data-cmd="italic" type="button" title="Italic"><em>I</em></button>
+        <button data-cmd="underline" type="button" title="Underline"><u>U</u></button>
+        <button data-cmd="strikeThrough" type="button" title="Strikethrough">S</button>
+        <span class="divider"></span>
+        <button data-cmd="formatBlock" data-value="h1" type="button">H1</button>
+        <button data-cmd="formatBlock" data-value="h2" type="button">H2</button>
+        <button data-cmd="formatBlock" data-value="blockquote" type="button">Quote</button>
+        <button data-cmd="formatBlock" data-value="p" type="button">Body</button>
+        <span class="divider"></span>
+        <button data-cmd="insertUnorderedList" type="button">• List</button>
+        <button data-cmd="insertOrderedList" type="button">1. List</button>
+        <button data-cmd="justifyLeft" type="button">Left</button>
+        <button data-cmd="justifyCenter" type="button">Center</button>
+        <button data-cmd="justifyRight" type="button">Right</button>
+        <span class="divider"></span>
+        <label class="color-tool" title="Text color">
+          Text
+          <input id="textColor" type="color" value="#162033">
+        </label>
+        <label class="color-tool" title="Highlight color">
+          Mark
+          <input id="highlightColor" type="color" value="#fff1a8">
+        </label>
+      </div>
+
+      <section class="content-grid">
+        <div class="document-stage">
+          <div class="ruler"></div>
+          <div class="typing-banner" id="typingBanner"></div>
+          <article id="editor" class="paper" contenteditable="true" spellcheck="true"></article>
+        </div>
+
+        <aside class="inspector">
+          <section class="panel">
+            <p class="eyebrow">Document health</p>
+            <div class="progress">
+              <span id="progressBar"></span>
+            </div>
+            <p class="hint" id="qualityHint">Start writing to build your document score.</p>
+            <div class="stat-grid">
+              <div><strong id="wordCount">0</strong><span>Words</span></div>
+              <div><strong id="readTime">0m</strong><span>Read time</span></div>
+              <div><strong id="commentCount">0</strong><span>Comments</span></div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="tabs">
+              <button class="active" data-panel="commentsPanel" type="button">Comments</button>
+              <button data-panel="activityPanel" type="button">Activity</button>
+              <button data-panel="versionsPanel" type="button">History</button>
+            </div>
+
+            <div id="commentsPanel" class="tab-panel active">
+              <textarea id="commentInput" rows="3" placeholder="Leave feedback for collaborators"></textarea>
+              <button id="addCommentBtn" class="wide-button" type="button">Add comment</button>
+              <div class="comments" id="comments"></div>
+            </div>
+
+            <div id="activityPanel" class="tab-panel">
+              <div class="timeline" id="activityList"></div>
+            </div>
+
+            <div id="versionsPanel" class="tab-panel">
+              <div class="versions" id="versionList"></div>
+            </div>
+          </section>
+
+          <section class="panel demo-panel">
+            <p class="eyebrow">Trainer demo checklist</p>
+            <ul>
+              <li>Create two accounts in two tabs.</li>
+              <li>Share the document with editor/commenter/viewer permission.</li>
+              <li>Type in one tab and watch the other update.</li>
+              <li>Add a comment and resolve it.</li>
+              <li>Show autosave, activity, history, permissions, and export.</li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js?v=5"></script>
+</body>
+</html>
